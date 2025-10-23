@@ -1,3 +1,5 @@
+## 生成結果はresults/output/guideline_improved.pdfにあります
+
 ![alt text](guildline_pipieline.png)
 
 # 金融庁ガイドライン生成パイプライン
